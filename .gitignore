@@ -1,0 +1,29 @@
+# Byte-code files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*~
+
+# Build artifacts and distributions
+build/
+dist/
+*.egg-info/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+
+# Logs and databases
+*.log
+*.sqlite3
